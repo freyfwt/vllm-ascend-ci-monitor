@@ -2,20 +2,20 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-11-29T03:45:09Z",
+  "updated_at": "2026-11-29T13:21:11Z",
   "latest_hour": {
-    "hour": "2026-11-29T02:00:00Z",
-    "status": "down",
+    "hour": "2026-11-29T12:00:00Z",
+    "status": "degraded",
     "coverage": "complete",
-    "runs": 34,
-    "jobs": 139,
+    "runs": 21,
+    "jobs": 83,
     "workflow_failures": 4,
     "infra_failures": 0,
-    "code_failures": 5,
-    "ignored_nonverdicts": 1,
-    "unresolved_failures": 4,
-    "probabilistic_jobs": 27,
-    "active_runs": 1,
+    "code_failures": 15,
+    "ignored_nonverdicts": 0,
+    "unresolved_failures": 2,
+    "probabilistic_jobs": 3,
+    "active_runs": 4,
     "reasons": {},
     "failures": [],
     "probabilistic": [
@@ -32,7 +32,7 @@
         "kind": "job",
         "workflow": "E2E",
         "job": "ci-gate",
-        "pass_rate_30d": 0.1042,
+        "pass_rate_30d": 0.1,
         "reason": "same_commit_mixed_outcomes"
       },
       {
@@ -40,76 +40,44 @@
         "kind": "job",
         "workflow": "E2E",
         "job": "select-tests",
-        "pass_rate_30d": 0.775,
-        "reason": "same_commit_mixed_outcomes"
-      },
-      {
-        "key": "job::Recipes Preview Comment::select-prs",
-        "kind": "job",
-        "workflow": "Recipes Preview Comment",
-        "job": "select-prs",
-        "pass_rate_30d": 0.9958,
+        "pass_rate_30d": 0.7875,
         "reason": "same_commit_mixed_outcomes"
       }
     ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 4,
-    "merge_gate_code_failures": 3,
+    "merge_gate_runs": 1,
+    "merge_gate_code_failures": 0,
     "merge_gate_policy_failures": 0,
-    "merge_blocking_ci_failures": 1,
-    "merge_gate_unknown_failures": 0,
+    "merge_blocking_ci_failures": 0,
+    "merge_gate_unknown_failures": 1,
     "nonblocking_ci_failures": 0,
     "merge_gate_evidence": [
       {
-        "run_id": 46214802059,
-        "sha": "fb0dfa00d348d34cf6f77e3a17b1e290604eda84",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "Run mypy for Python 3.10, 3.11 and 3.12 in parallel",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46214802059/job/141196897264",
-        "kind": "code"
-      },
-      {
-        "run_id": 46214917428,
-        "sha": "fcc20a4b765bb4c3201c2e44aaa2a65a7719353f",
-        "reason": "SAME_SHA_MIXED_OUTCOME",
-        "evidence": "pre-commit failed and passed on the same commit",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46214917428/job/141197285996",
-        "kind": "ci"
-      },
-      {
-        "run_id": 46215941548,
-        "sha": "9eb33f0dce6f349084a9cb90d64e1adc49939177",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "Run mypy for Python 3.10, 3.11 and 3.12 in parallel",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46215941548/job/141200542310",
-        "kind": "code"
-      },
-      {
-        "run_id": 46216885776,
-        "sha": "ebc267c15507b6358fa37b35ceea54da7b7bbcec",
-        "reason": "TEST_FAILURE",
-        "evidence": "\u001b[31m-    assert metadata.num_accepted_tokens[: metadata.num_spec_decodes].tolist() == accepted[\u001b[m",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46216885776/job/141203296096",
-        "kind": "code"
+        "run_id": 46262390480,
+        "sha": "586a8941fa1429cf72eacf0668080dc6fcaa705b",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46262390480/job/141345688464",
+        "kind": "unknown"
       }
     ]
   },
   "days_tracked": 121,
   "overall": {
     "availability": 0.929181,
-    "availability_floor": 0.377732,
-    "coverage": 0.406521,
+    "availability_floor": 0.376426,
+    "coverage": 0.405116,
     "observed_hours": 1172,
-    "healthy_hours": 287,
-    "degraded_hours": 802,
+    "healthy_hours": 288,
+    "degraded_hours": 801,
     "down_hours": 83,
-    "unknown_hours": 1711,
-    "merge_gate_runs": 10713,
+    "unknown_hours": 1721,
+    "merge_gate_runs": 10676,
     "merge_blocking_ci_failures": 114,
-    "merge_gate_unknown_failures": 6114,
+    "merge_gate_unknown_failures": 6080,
     "infra_failures": 0,
-    "code_failures": 13880,
-    "unresolved_failures": 13245,
-    "probabilistic_jobs": 40682
+    "code_failures": 13804,
+    "unresolved_failures": 13159,
+    "probabilistic_jobs": 40356
   }
 }
