@@ -2,73 +2,242 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-11-29T21:45:06Z",
+  "updated_at": "2026-11-30T03:28:39Z",
   "latest_hour": {
-    "hour": "2026-11-29T20:00:00Z",
-    "status": "healthy",
+    "hour": "2026-11-30T02:00:00Z",
+    "status": "down",
     "coverage": "complete",
-    "runs": 3,
-    "jobs": 22,
-    "workflow_failures": 0,
+    "runs": 198,
+    "jobs": 794,
+    "workflow_failures": 27,
     "infra_failures": 0,
-    "code_failures": 0,
-    "ignored_nonverdicts": 0,
-    "unresolved_failures": 0,
-    "probabilistic_jobs": 3,
-    "active_runs": 3,
+    "code_failures": 26,
+    "ignored_nonverdicts": 56,
+    "unresolved_failures": 28,
+    "probabilistic_jobs": 81,
+    "active_runs": 21,
     "reasons": {},
     "failures": [],
     "probabilistic": [
       {
-        "key": "job::Nightly-A3-560T (scheduled)::single-node (releases-v0.30.0, qwen_3_6_27b_w8a8_A3, linux-aarch64-a3-800i-16, qwen_3_6_27b_w8a8_... / qwen_3_6_27b_w8a8_A3",
+        "key": "job::E2E::pre-commit",
         "kind": "job",
-        "workflow": "Nightly-A3-560T (scheduled)",
-        "job": "single-node (releases-v0.30.0, qwen_3_6_27b_w8a8_A3, linux-aarch64-a3-800i-16, qwen_3_6_27b_w8a8_... / qwen_3_6_27b_w8a8_A3",
-        "pass_rate_30d": 0.7143,
+        "workflow": "E2E",
+        "job": "pre-commit",
+        "pass_rate_30d": 0.7125,
         "reason": "same_commit_mixed_outcomes"
       },
       {
-        "key": "job::Nightly-A3-560T (scheduled)::single-node (releases-v0.30.0, MiniMax-M3-W8A8-A3, linux-aarch64-a3-800i-16, MiniMax-M3-W8A8-A3.y... / MiniMax-M3-W8A8-A3",
+        "key": "job::E2E::select-tests",
         "kind": "job",
-        "workflow": "Nightly-A3-560T (scheduled)",
-        "job": "single-node (releases-v0.30.0, MiniMax-M3-W8A8-A3, linux-aarch64-a3-800i-16, MiniMax-M3-W8A8-A3.y... / MiniMax-M3-W8A8-A3",
-        "pass_rate_30d": 0.7143,
+        "workflow": "E2E",
+        "job": "select-tests",
+        "pass_rate_30d": 0.7583,
         "reason": "same_commit_mixed_outcomes"
       },
       {
-        "key": "job::Nightly-A3-560T (scheduled)::single-node (releases-v0.30.0, Qwen3-235B-A22B-W8A8_piecewise_fullgraph_A3, linux-aarch64-a3-800i... / Qwen3-235B-A22B-W8A8_piecewise_fullgraph_A3",
+        "key": "job::Doc Test::Installation (source, ubuntu)",
         "kind": "job",
-        "workflow": "Nightly-A3-560T (scheduled)",
-        "job": "single-node (releases-v0.30.0, Qwen3-235B-A22B-W8A8_piecewise_fullgraph_A3, linux-aarch64-a3-800i... / Qwen3-235B-A22B-W8A8_piecewise_fullgraph_A3",
-        "pass_rate_30d": 0.7143,
+        "workflow": "Doc Test",
+        "job": "Installation (source, ubuntu)",
+        "pass_rate_30d": 0.8718,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 1-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 1-5)",
+        "pass_rate_30d": 0.9208,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 4-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 4-5)",
+        "pass_rate_30d": 0.9021,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 3-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 3-5)",
+        "pass_rate_30d": 0.8828,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 2-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 2-5)",
+        "pass_rate_30d": 0.8875,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a2-1 card-(part 2-7)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a2-1 card-(part 2-7)",
+        "pass_rate_30d": 0.9333,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 5-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 5-5)",
+        "pass_rate_30d": 0.8903,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 3-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 3-5)",
+        "pass_rate_30d": 0.8708,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 5-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-2 card-(part 5-5)",
+        "pass_rate_30d": 0.9103,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 1-5)",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "run-selected-tests (vllm@c410543d9ffff03f5f6c4a8c0ae1d3ad082c4a15) / a3-4 card-(part 1-5)",
+        "pass_rate_30d": 0.9,
         "reason": "same_commit_mixed_outcomes"
       }
     ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 0,
-    "merge_gate_code_failures": 0,
+    "merge_gate_runs": 26,
+    "merge_gate_code_failures": 13,
     "merge_gate_policy_failures": 0,
-    "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 0,
+    "merge_blocking_ci_failures": 1,
+    "merge_gate_unknown_failures": 12,
     "nonblocking_ci_failures": 0,
-    "merge_gate_evidence": []
+    "merge_gate_evidence": [
+      {
+        "run_id": 46337764810,
+        "sha": "c468effef6448d5c96a768825a3e191107e2ba98",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run mypy for Python 3.10, 3.11 and 3.12 in parallel",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46337764810/job/141583107938",
+        "kind": "code"
+      },
+      {
+        "run_id": 46338322441,
+        "sha": "e55459826511968266549aa674ab9cde3edd28ef",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338322441/job/141584822803",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 46338136010,
+        "sha": "5fc461b200c92e98028e038fbd33a477d27fae80",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run mypy",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338136010/job/141585191466",
+        "kind": "code"
+      },
+      {
+        "run_id": 46337352253,
+        "sha": "bde436939b5f3fd9fb8ea5f2d046d4e37c1ff71e",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Resolve source snapshot",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46337352253/job/141585059633",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 46338001557,
+        "sha": "807ddd7f26e238747e07d9bbcfa83ae8f1e553bb",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "::group::mypy Python 3.11 (failed)",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338001557/job/141585378113",
+        "kind": "code"
+      },
+      {
+        "run_id": 46338444793,
+        "sha": "146aeab44b66c450b523074ad825f2f93c9633e7",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "::group::mypy Python 3.12 (failed)",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338444793/job/141585493911",
+        "kind": "code"
+      },
+      {
+        "run_id": 46337271596,
+        "sha": "c29c8c5cbdb1c63e1fee30a07b201937850e4999",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Resolve source snapshot",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46337271596/job/141585575457",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 46338710158,
+        "sha": "613a95cfbe9ca529dd95d0d1f375aaf9b7d97118",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run pre-commit",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338710158/job/141586068699",
+        "kind": "code"
+      },
+      {
+        "run_id": 46338884009,
+        "sha": "055c1b9fa18f5610b9836746704ad34e74a56164",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run pre-commit",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338884009/job/141586270042",
+        "kind": "code"
+      },
+      {
+        "run_id": 46337966647,
+        "sha": "b4e74eeaf6960d3b19358b723759c6e24d2e112d",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Resolve source snapshot",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46337966647/job/141586389494",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 46338424351,
+        "sha": "1fe96e390df5e7c99e6d4b12299c9aae613d7818",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338424351/job/141588838096",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 46338429758,
+        "sha": "a457a3b2f1ed239ed451839ca7bd9d6d9d2a5744",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/46338429758/job/141589618712",
+        "kind": "unknown"
+      }
+    ]
   },
-  "days_tracked": 121,
+  "days_tracked": 122,
   "overall": {
-    "availability": 0.928938,
-    "availability_floor": 0.374009,
-    "coverage": 0.40262,
-    "observed_hours": 1168,
-    "healthy_hours": 287,
-    "degraded_hours": 798,
-    "down_hours": 83,
-    "unknown_hours": 1733,
-    "merge_gate_runs": 10666,
-    "merge_blocking_ci_failures": 114,
-    "merge_gate_unknown_failures": 6073,
+    "availability": 0.928266,
+    "availability_floor": 0.373925,
+    "coverage": 0.402821,
+    "observed_hours": 1171,
+    "healthy_hours": 288,
+    "degraded_hours": 799,
+    "down_hours": 84,
+    "unknown_hours": 1736,
+    "merge_gate_runs": 10705,
+    "merge_blocking_ci_failures": 115,
+    "merge_gate_unknown_failures": 6093,
     "infra_failures": 0,
-    "code_failures": 13767,
-    "unresolved_failures": 13146,
-    "probabilistic_jobs": 40309
+    "code_failures": 13709,
+    "unresolved_failures": 13117,
+    "probabilistic_jobs": 40224
   }
 }
