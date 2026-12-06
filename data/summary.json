@@ -2,81 +2,122 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-12-06T03:56:16Z",
+  "updated_at": "2026-12-06T13:25:48Z",
   "latest_hour": {
-    "hour": "2026-12-06T02:00:00Z",
+    "hour": "2026-12-06T12:00:00Z",
     "status": "degraded",
     "coverage": "complete",
-    "runs": 27,
-    "jobs": 131,
-    "workflow_failures": 4,
+    "runs": 40,
+    "jobs": 205,
+    "workflow_failures": 3,
     "infra_failures": 0,
-    "code_failures": 4,
+    "code_failures": 2,
     "ignored_nonverdicts": 0,
-    "unresolved_failures": 5,
-    "probabilistic_jobs": 0,
-    "active_runs": 1,
+    "unresolved_failures": 3,
+    "probabilistic_jobs": 5,
+    "active_runs": 2,
     "reasons": {},
     "failures": [],
-    "probabilistic": [],
+    "probabilistic": [
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+        "pass_rate_30d": 0.84,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+        "pass_rate_30d": 0.8727,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+        "pass_rate_30d": 0.9545,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+        "pass_rate_30d": 0.9762,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+        "pass_rate_30d": 0.9773,
+        "reason": "same_commit_mixed_outcomes"
+      }
+    ],
     "merge_gate_analyzed": true,
     "merge_gate_runs": 4,
-    "merge_gate_code_failures": 3,
+    "merge_gate_code_failures": 1,
     "merge_gate_policy_failures": 0,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 1,
+    "merge_gate_unknown_failures": 3,
     "nonblocking_ci_failures": 0,
     "merge_gate_evidence": [
       {
-        "run_id": 47596780445,
-        "sha": "0dcdb97dd2f0556dcbd38f333e35e794cdc7e110",
+        "run_id": 47650445592,
+        "sha": "95823d7ead33cfd76df29c27a3159550a488f707",
         "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "Run pre-commit",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47596780445/job/145916398289",
+        "evidence": "Install and run Gitleaks Secret Scan",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47650445592/job/146085337209",
         "kind": "code"
       },
       {
-        "run_id": 47598678076,
-        "sha": "e2fbf504039b5f058715d5187b899bf08824f227",
-        "reason": "TEST_FAILURE",
-        "evidence": "\u001b[94m296 |\u001b[0m         raise AssertionError(\"unparseable entry must not recompile\")",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47598678076/job/145922072344",
-        "kind": "code"
-      },
-      {
-        "run_id": 47599997969,
-        "sha": "810fe0ce7a7fce1a429be3abbc643cfda61264a6",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "::group::mypy Python 3.11 (failed)",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47599997969/job/145926974186",
-        "kind": "code"
-      },
-      {
-        "run_id": 47599229827,
-        "sha": "e321f39616f67af5305b5c2fcbcc0af7cc6b7d79",
+        "run_id": 47650249520,
+        "sha": "e44f94e586b0869e93175f28a3dadfdcea1089cd",
         "reason": "CI_GATE_FAILURE_UNEXPLAINED",
         "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47599229827/job/145928275415",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47650249520/job/146088786187",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47649543323,
+        "sha": "af6417155c37816c74e9c05b80c55a9ab42d445d",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47649543323/job/146089582878",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47610401465,
+        "sha": "b97876260e84d7ca3acbf9d96d7dd49de6470bab",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47610401465/job/146090061957",
         "kind": "unknown"
       }
     ]
   },
   "days_tracked": 128,
   "overall": {
-    "availability": 0.92987,
-    "availability_floor": 0.352016,
-    "coverage": 0.378564,
-    "observed_hours": 1155,
+    "availability": 0.930616,
+    "availability_floor": 0.350539,
+    "coverage": 0.376674,
+    "observed_hours": 1153,
     "healthy_hours": 287,
-    "degraded_hours": 787,
-    "down_hours": 81,
-    "unknown_hours": 1896,
-    "merge_gate_runs": 10665,
-    "merge_blocking_ci_failures": 110,
-    "merge_gate_unknown_failures": 6189,
+    "degraded_hours": 786,
+    "down_hours": 80,
+    "unknown_hours": 1908,
+    "merge_gate_runs": 10569,
+    "merge_blocking_ci_failures": 109,
+    "merge_gate_unknown_failures": 6136,
     "infra_failures": 0,
-    "code_failures": 13598,
-    "unresolved_failures": 13028,
-    "probabilistic_jobs": 38774
+    "code_failures": 13469,
+    "unresolved_failures": 12913,
+    "probabilistic_jobs": 38030
   }
 }
