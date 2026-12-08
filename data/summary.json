@@ -2,20 +2,20 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-12-07T15:24:55Z",
+  "updated_at": "2026-12-08T04:28:29Z",
   "latest_hour": {
-    "hour": "2026-12-07T14:00:00Z",
-    "status": "down",
+    "hour": "2026-12-08T03:00:00Z",
+    "status": "degraded",
     "coverage": "complete",
-    "runs": 212,
-    "jobs": 679,
-    "workflow_failures": 27,
+    "runs": 354,
+    "jobs": 1185,
+    "workflow_failures": 47,
     "infra_failures": 0,
-    "code_failures": 13,
-    "ignored_nonverdicts": 56,
-    "unresolved_failures": 27,
-    "probabilistic_jobs": 29,
-    "active_runs": 23,
+    "code_failures": 44,
+    "ignored_nonverdicts": 62,
+    "unresolved_failures": 46,
+    "probabilistic_jobs": 36,
+    "active_runs": 8,
     "reasons": {},
     "failures": [],
     "probabilistic": [
@@ -24,7 +24,15 @@
         "kind": "job",
         "workflow": "E2E",
         "job": "pre-commit",
-        "pass_rate_30d": 0.8125,
+        "pass_rate_30d": 0.8208,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+        "pass_rate_30d": 0.8704,
         "reason": "same_commit_mixed_outcomes"
       },
       {
@@ -32,132 +40,172 @@
         "kind": "job",
         "workflow": "E2E",
         "job": "ci-gate",
-        "pass_rate_30d": 0.1125,
+        "pass_rate_30d": 0.1208,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::[BugFix][Observability] Remove sp_padding_mask metric hook over graph-mode safety concern::cpu-ut (vllm@v0.34.0) / cpu-ut card-(part 1-1)",
+        "kind": "job",
+        "workflow": "[BugFix][Observability] Remove sp_padding_mask metric hook over graph-mode safety concern",
+        "job": "cpu-ut (vllm@v0.34.0) / cpu-ut card-(part 1-1)",
+        "pass_rate_30d": 0.5,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::[BugFix][Observability] Remove sp_padding_mask metric hook over graph-mode safety concern::cpu-ut (vllm@bb3c77db33af7fe5117a125bbf138a38099f59bc) / cpu-ut card-(part 1-1)",
+        "kind": "job",
+        "workflow": "[BugFix][Observability] Remove sp_padding_mask metric hook over graph-mode safety concern",
+        "job": "cpu-ut (vllm@bb3c77db33af7fe5117a125bbf138a38099f59bc) / cpu-ut card-(part 1-1)",
+        "pass_rate_30d": 0.5,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::[Misc] Bump MemFabric and MemCache hybrid to 1.5.0.dev20261207::cpu-ut (vllm@v0.34.0) / cpu-ut card-(part 1-1)",
+        "kind": "job",
+        "workflow": "[Misc] Bump MemFabric and MemCache hybrid to 1.5.0.dev20261207",
+        "job": "cpu-ut (vllm@v0.34.0) / cpu-ut card-(part 1-1)",
+        "pass_rate_30d": 0.6667,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::[BugFix][KV Offload] Fence and report failed native NPU transfers::select-tests",
+        "kind": "job",
+        "workflow": "[BugFix][KV Offload] Fence and report failed native NPU transfers",
+        "job": "select-tests",
+        "pass_rate_30d": 0.6667,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::[Test] Fix hybrid MTP lookahead UT on vLLM main::ci-gate",
+        "kind": "job",
+        "workflow": "[Test] Fix hybrid MTP lookahead UT on vLLM main",
+        "job": "ci-gate",
+        "pass_rate_30d": 0.5,
         "reason": "same_commit_mixed_outcomes"
       }
     ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 29,
-    "merge_gate_code_failures": 3,
+    "merge_gate_runs": 43,
+    "merge_gate_code_failures": 12,
     "merge_gate_policy_failures": 0,
-    "merge_blocking_ci_failures": 4,
-    "merge_gate_unknown_failures": 22,
+    "merge_blocking_ci_failures": 0,
+    "merge_gate_unknown_failures": 30,
     "nonblocking_ci_failures": 0,
     "merge_gate_evidence": [
       {
-        "run_id": 47822462194,
-        "sha": "bd92592d6384ed21ae191636d2af7b6e48cf34cd",
-        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-        "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47822462194/job/146651642321",
+        "run_id": 47974426367,
+        "sha": "f24e901081651d3fe30a254105b98c6ddb7abe9f",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Resolve source snapshot",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47974426367/job/147171001831",
         "kind": "unknown"
       },
       {
-        "run_id": 47823079172,
-        "sha": "8a184f0aa80cdf551c1aafc8b7027865c9f2d33d",
+        "run_id": 47973107726,
+        "sha": "1e036d2cf0ad64612e4d1c252949f473e52dd20b",
         "reason": "CI_GATE_FAILURE_UNEXPLAINED",
         "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47823079172/job/146652277260",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47973107726/job/147171050161",
         "kind": "unknown"
       },
       {
-        "run_id": 47787043402,
-        "sha": "4062dcc337bc754591f442154066956aa23533d2",
-        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-        "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47787043402/job/146670494553",
-        "kind": "unknown"
-      },
-      {
-        "run_id": 47801849855,
-        "sha": "08a28a87bf703165ef03ee4b69061f9a3b6ff5b9",
-        "reason": "DOWNLOAD",
-        "evidence": "cause: Failed to fetch: https://download.pytorch.org/whl/cpu/anyio/",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47801849855/job/146661921592",
-        "kind": "ci"
-      },
-      {
-        "run_id": 47822791027,
-        "sha": "28e0adb762844115499629d93778591ccc073dbe",
-        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-        "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47822791027/job/146657756279",
-        "kind": "unknown"
-      },
-      {
-        "run_id": 47805552906,
-        "sha": "0e2501e29b3a94354f7cfeca4508edab07b17e67",
-        "reason": "DOWNLOAD",
-        "evidence": "cause: Failed to fetch: https://download.pytorch.org/whl/cpu/torchvision/",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47805552906/job/146662182197",
-        "kind": "ci"
-      },
-      {
-        "run_id": 47822680779,
-        "sha": "2b2d9dc71b1e0c54f609c3913dbcde55ee49164a",
-        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-        "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47822680779/job/146651764640",
-        "kind": "unknown"
-      },
-      {
-        "run_id": 47815922807,
-        "sha": "e75d3140b56c6f33ee53bee99782556f721ef4f2",
-        "reason": "TEST_FAILURE",
-        "evidence": "TypeError: vars() argument must have __dict__ attribute",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47815922807/job/146687493482",
+        "run_id": 47975450555,
+        "sha": "1e338dd96ebeba81cc2957e7a576547e0b48f737",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run pre-commit",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47975450555/job/147173055984",
         "kind": "code"
       },
       {
-        "run_id": 47809080336,
-        "sha": "3356bfc5fb41d87bed53355924609ae1cb3680d9",
-        "reason": "DOWNLOAD",
-        "evidence": "cause: Failed to fetch: https://download.pytorch.org/whl/cpu/torchaudio/",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47809080336/job/146703261117",
-        "kind": "ci"
+        "run_id": 47975494424,
+        "sha": "88c85ed57c6a5560bae20e533a0247ba80cc3879",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "::group::mypy Python 3.12 (failed)",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47975494424/job/147173328820",
+        "kind": "code"
       },
       {
-        "run_id": 47835962867,
-        "sha": "fa9f41899baed2f4a29d38d788619ed74f1262f3",
+        "run_id": 47975065014,
+        "sha": "03261315303cac90a5904ae3f75e29d22c3b1dfc",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Resolve source snapshot",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47975065014/job/147173365120",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47975268979,
+        "sha": "4070f36d476c11002ffbb4462a11eedbb0c0f40e",
+        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+        "evidence": "Validate test coverage config",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47975268979/job/147173596476",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47974492107,
+        "sha": "4cd1c31766f93fad02f12c78f6ac0cec0d8784b0",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47974492107/job/147176394861",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47970574227,
+        "sha": "e5b5a59df8940ca8fb99f5f7b74e475b1832f486",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47970574227/job/147177250425",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 47976946618,
+        "sha": "5337c57c2a9d3013eaf36216d268c01fd6a89880",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run pre-commit",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47976946618/job/147177477572",
+        "kind": "code"
+      },
+      {
+        "run_id": 47976953482,
+        "sha": "8785889817cb5dad9985248839fdc5b8bdba1e35",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "pre-commit hook(s) made changes.",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47976953482/job/147177889797",
+        "kind": "code"
+      },
+      {
+        "run_id": 47974420176,
+        "sha": "11dbf3f22f15768deaf5de8b7bc377ca0c2cf715",
         "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
         "evidence": "::group::mypy Python 3.11 (failed)",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47835962867/job/146706672057",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47974420176/job/147179073660",
         "kind": "code"
       },
       {
-        "run_id": 47820628037,
-        "sha": "8a04988d60f8387ec615796becd035577c52223f",
-        "reason": "DOWNLOAD",
-        "evidence": "cause: Failed to fetch: https://download.pytorch.org/whl/cpu/torchaudio/",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47820628037/job/146709996733",
-        "kind": "ci"
-      },
-      {
-        "run_id": 47823864333,
-        "sha": "1db261f5a3ba9009059394b738ecad6c56f7259a",
+        "run_id": 47976903444,
+        "sha": "904f98e3711eff5d387452bec018f835f39cff63",
         "reason": "CI_GATE_FAILURE_UNEXPLAINED",
         "evidence": "CODEOWNERS approval check | Check all required jobs",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47823864333/job/146710849011",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/47976903444/job/147179540218",
         "kind": "unknown"
       }
     ]
   },
-  "days_tracked": 129,
+  "days_tracked": 130,
   "overall": {
     "availability": 0.929196,
-    "availability_floor": 0.344347,
-    "coverage": 0.370586,
+    "availability_floor": 0.342903,
+    "coverage": 0.369032,
     "observed_hours": 1144,
     "healthy_hours": 286,
     "degraded_hours": 777,
     "down_hours": 81,
-    "unknown_hours": 1943,
-    "merge_gate_runs": 10412,
+    "unknown_hours": 1956,
+    "merge_gate_runs": 10424,
     "merge_blocking_ci_failures": 113,
-    "merge_gate_unknown_failures": 6055,
+    "merge_gate_unknown_failures": 6092,
     "infra_failures": 0,
-    "code_failures": 13084,
-    "unresolved_failures": 12735,
-    "probabilistic_jobs": 36375
+    "code_failures": 13071,
+    "unresolved_failures": 12737,
+    "probabilistic_jobs": 36059
   }
 }
