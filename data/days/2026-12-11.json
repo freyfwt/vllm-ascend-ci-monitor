@@ -2,28 +2,28 @@
   "schema_version": 2,
   "date": "2026-12-11",
   "timezone": "UTC",
-  "updated_at": "2026-12-11T00:07:33Z",
-  "status": "unknown",
+  "updated_at": "2026-12-11T15:08:50Z",
+  "status": "down",
   "metrics": {
-    "availability": null,
-    "availability_floor": null,
-    "coverage": null,
-    "expected_hours": 0,
-    "observed_hours": 0,
+    "availability": 0.666667,
+    "availability_floor": 0.133333,
+    "coverage": 0.2,
+    "expected_hours": 15,
+    "observed_hours": 3,
     "healthy_hours": 0,
-    "degraded_hours": 0,
-    "down_hours": 0,
-    "unknown_hours": 0,
-    "runs": 0,
-    "jobs": 0,
-    "merge_gate_runs": 0,
-    "merge_gate_code_failures": 0,
-    "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 0,
+    "degraded_hours": 2,
+    "down_hours": 1,
+    "unknown_hours": 12,
+    "runs": 344,
+    "jobs": 1360,
+    "merge_gate_runs": 42,
+    "merge_gate_code_failures": 15,
+    "merge_blocking_ci_failures": 1,
+    "merge_gate_unknown_failures": 25,
     "infra_failures": 0,
-    "code_failures": 0,
-    "unresolved_failures": 0,
-    "probabilistic_jobs": 0
+    "code_failures": 28,
+    "unresolved_failures": 37,
+    "probabilistic_jobs": 12
   },
   "hours": [
     {
@@ -270,69 +270,347 @@
     },
     {
       "hour": "2026-12-11T11:00:00Z",
-      "status": "unknown",
+      "status": "down",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 130,
+      "jobs": 478,
+      "workflow_failures": 9,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 3,
+      "ignored_nonverdicts": 11,
+      "unresolved_failures": 9,
+      "probabilistic_jobs": 4,
+      "active_runs": 1,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1375,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::pre-commit",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.8042,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 12,
+      "merge_gate_code_failures": 2,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 1,
+      "merge_gate_unknown_failures": 8,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 48768627636,
+          "sha": "89f586a2920c5c741bcd3d2385b6886821bf0da0",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.12 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48768627636/job/149929332445",
+          "kind": "code"
+        },
+        {
+          "run_id": 48765968773,
+          "sha": "08e5814db463ee4a8c34262710004db28603ba50",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48765968773/job/149930550248",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48747954401,
+          "sha": "3b754771de51a20e5d86af532ba4cb73fa34329e",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48747954401/job/149931616473",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48769764864,
+          "sha": "25ac650af8072648317a00d70c07d214c960d657",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48769764864/job/149938253324",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48748836180,
+          "sha": "68931540c883ba5903382f146fff9796907190cc",
+          "reason": "DOWNLOAD",
+          "evidence": "cause: Failed to fetch: https://download.pytorch.org/whl/cpu/certifi/",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48748836180/job/149940624168",
+          "kind": "ci"
+        },
+        {
+          "run_id": 48770655722,
+          "sha": "79965c807657741a73e8d544b6454086c87199cc",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48770655722/job/149943629103",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48759956172,
+          "sha": "260465b3ccf33651416c84f5eaefea7b04bf1927",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48759956172/job/149947772965",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48760813587,
+          "sha": "afeb22bf910803b4c33d4f395da363a484468474",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48760813587/job/149951257113",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48773812103,
+          "sha": "ac5714a89528c3ffe1c1027ba3304a4a11352b64",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48773812103/job/149953609275",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48757218221,
+          "sha": "43ec5a3818cef262f6f856506e0abc292f6d7912",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48757218221/job/149954189974",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48777264104,
+          "sha": "caaef8d5aee3487a2866e761e5b624f495db2b97",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.12 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48777264104/job/149957676428",
+          "kind": "code"
+        }
+      ]
     },
     {
       "hour": "2026-12-11T12:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 141,
+      "jobs": 627,
+      "workflow_failures": 23,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 18,
+      "ignored_nonverdicts": 5,
+      "unresolved_failures": 23,
+      "probabilistic_jobs": 8,
+      "active_runs": 1,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::pre-commit",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.8042,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1375,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 24,
+      "merge_gate_code_failures": 12,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 12,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 48777969520,
+          "sha": "cce55ce2664bfa053a13a263ff06d075ba03f37f",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.11 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48777969520/job/149960117150",
+          "kind": "code"
+        },
+        {
+          "run_id": 48777788686,
+          "sha": "e9ae21e666e8f2cbfddf3b229992e4f2b667b2a5",
+          "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+          "evidence": "Reject invalid test coverage config",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48777788686/job/149961899842",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48778788547,
+          "sha": "3bf691d1cfa009d6ee3cf6f309d7fcb84764d7dd",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.11 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48778788547/job/149963452493",
+          "kind": "code"
+        },
+        {
+          "run_id": 48776739280,
+          "sha": "88c845d21ed6f0b27c07f4aacdcdc77d96d1abc7",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48776739280/job/149963843322",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48779706487,
+          "sha": "17fa82a932b2593ed2f897d3633dce8152adc2b3",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.12 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48779706487/job/149966646086",
+          "kind": "code"
+        },
+        {
+          "run_id": 48778049597,
+          "sha": "4063671b4f323855933de5f24e93080ac86f5cf9",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48778049597/job/149969076162",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48727761871,
+          "sha": "17621394bf8daecf13375ce09f626e886d67ac93",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48727761871/job/149969725566",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48780795475,
+          "sha": "75209c17ff2dc164a0c7399fb12acb749b542d7c",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.10 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48780795475/job/149970301876",
+          "kind": "code"
+        },
+        {
+          "run_id": 48773827103,
+          "sha": "2d6fb1e89700c3dde4174c8e98d1341369d6cd2e",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "pre-commit hook(s) made changes.",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48773827103/job/149971453377",
+          "kind": "code"
+        },
+        {
+          "run_id": 48771919557,
+          "sha": "e1ec42be5250b495ce3b4524657af9edf76cf5da",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.10 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48771919557/job/149972707774",
+          "kind": "code"
+        },
+        {
+          "run_id": 48778488817,
+          "sha": "1f9fae147d92264f9c21fba356482e91d02fbef7",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48778488817/job/149972721878",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48781132195,
+          "sha": "2d6fb1e89700c3dde4174c8e98d1341369d6cd2e",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "pre-commit hook(s) made changes.",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48781132195/job/149973252399",
+          "kind": "code"
+        }
+      ]
     },
     {
       "hour": "2026-12-11T13:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 73,
+      "jobs": 255,
+      "workflow_failures": 6,
       "infra_failures": 0,
-      "code_failures": 0,
+      "code_failures": 7,
       "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
+      "unresolved_failures": 5,
       "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "active_runs": 3,
       "reasons": {},
       "failures": [],
       "probabilistic": [],
-      "merge_gate_evidence": []
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 6,
+      "merge_gate_code_failures": 1,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 5,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 48778816178,
+          "sha": "244a423af9ceb95ccb2168f1b5487ab29c7130e4",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48778816178/job/149993760961",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48770737611,
+          "sha": "3b754771de51a20e5d86af532ba4cb73fa34329e",
+          "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+          "evidence": "Run selected tests with device",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48770737611/job/149996847135",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48789380987,
+          "sha": "03b389243b3f38d9b1a38c99243b8824ccd5b9a2",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.11 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48789380987/job/149999634016",
+          "kind": "code"
+        },
+        {
+          "run_id": 48708643515,
+          "sha": "c0a18963e6d725c9ea52a3cd9efd5d468fa8e6a7",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48708643515/job/150007041359",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48780952515,
+          "sha": "4f5d5ab320b121bc459036db927287907a38ae43",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48780952515/job/150020298686",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 48793821575,
+          "sha": "7863bfe33c6c81ce7201b57218a9cb4f4bb16e64",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/48793821575/job/150024424812",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-11T14:00:00Z",
