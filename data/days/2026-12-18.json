@@ -2,28 +2,28 @@
   "schema_version": 2,
   "date": "2026-12-18",
   "timezone": "UTC",
-  "updated_at": "2026-12-18T05:20:23Z",
+  "updated_at": "2026-12-18T11:26:04Z",
   "status": "degraded",
   "metrics": {
     "availability": 1.0,
-    "availability_floor": 0.6,
-    "coverage": 0.6,
-    "expected_hours": 5,
-    "observed_hours": 3,
+    "availability_floor": 0.545455,
+    "coverage": 0.545455,
+    "expected_hours": 11,
+    "observed_hours": 6,
     "healthy_hours": 0,
-    "degraded_hours": 3,
+    "degraded_hours": 6,
     "down_hours": 0,
-    "unknown_hours": 2,
-    "runs": 937,
-    "jobs": 2489,
-    "merge_gate_runs": 14,
-    "merge_gate_code_failures": 2,
+    "unknown_hours": 5,
+    "runs": 1881,
+    "jobs": 5250,
+    "merge_gate_runs": 39,
+    "merge_gate_code_failures": 4,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 12,
+    "merge_gate_unknown_failures": 35,
     "infra_failures": 0,
-    "code_failures": 87,
-    "unresolved_failures": 51,
-    "probabilistic_jobs": 31
+    "code_failures": 189,
+    "unresolved_failures": 100,
+    "probabilistic_jobs": 107
   },
   "hours": [
     {
@@ -112,11 +112,11 @@
         }
       ],
       "merge_gate_analyzed": true,
-      "merge_gate_runs": 7,
+      "merge_gate_runs": 6,
       "merge_gate_code_failures": 1,
       "merge_gate_policy_failures": 0,
       "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 6,
+      "merge_gate_unknown_failures": 5,
       "nonblocking_ci_failures": 0,
       "merge_gate_evidence": [
         {
@@ -125,14 +125,6 @@
           "reason": "CI_GATE_FAILURE_UNEXPLAINED",
           "evidence": "CODEOWNERS approval check | Check all required jobs",
           "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50207370538/job/154846296643",
-          "kind": "unknown"
-        },
-        {
-          "run_id": 50203754073,
-          "sha": "9be211d922436c0f132007575c22bb5719ad911d",
-          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-          "evidence": "CODEOWNERS approval check | Check all required jobs",
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50203754073/job/154852818817",
           "kind": "unknown"
         },
         {
@@ -334,11 +326,11 @@
         }
       ],
       "merge_gate_analyzed": true,
-      "merge_gate_runs": 3,
+      "merge_gate_runs": 2,
       "merge_gate_code_failures": 1,
       "merge_gate_policy_failures": 0,
       "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 2,
+      "merge_gate_unknown_failures": 1,
       "nonblocking_ci_failures": 0,
       "merge_gate_evidence": [
         {
@@ -347,14 +339,6 @@
           "reason": "MERGE_PATH_FAILURE_UNKNOWN",
           "evidence": "Resolve source snapshot",
           "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50221654980/job/154892919361",
-          "kind": "unknown"
-        },
-        {
-          "run_id": 50221936573,
-          "sha": "4110869c1201cf84a15736ae1f4fbfd943bfe6c5",
-          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
-          "evidence": "CODEOWNERS approval check | Check all required jobs",
-          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50221936573/job/154896610259",
           "kind": "unknown"
         },
         {
@@ -435,69 +419,548 @@
     },
     {
       "hour": "2026-12-18T08:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 347,
+      "jobs": 516,
+      "workflow_failures": 28,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 29,
+      "ignored_nonverdicts": 4,
+      "unresolved_failures": 13,
+      "probabilistic_jobs": 12,
+      "active_runs": 1,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9125,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26430::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26430",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.3333,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1333,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::select-tests",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "select-tests",
+          "pass_rate_30d": 0.8,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::unit-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "unit-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.75,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 5,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 5,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 50254190797,
+          "sha": "817edc0251cbce20e150e99e11242cf11d53e738",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50254190797/job/154999227026",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50254097234,
+          "sha": "bc2d23c5d717405fdbe5c7f4858e1c06f4d1a444",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50254097234/job/154998757488",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50253380439,
+          "sha": "64d8be67cad0d4e9ae013362e77e2e393e45f7ff",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50253380439/job/155004621918",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50254272972,
+          "sha": "1c7be62a42c1eba68eab56322c77ec1dd35250d4",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50254272972/job/155008117435",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50257291703,
+          "sha": "eb582e0c9826902e6618badd2d55f4557187b4d7",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50257291703/job/155010260893",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-18T09:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 358,
+      "jobs": 1411,
+      "workflow_failures": 32,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 48,
+      "ignored_nonverdicts": 107,
+      "unresolved_failures": 21,
+      "probabilistic_jobs": 50,
+      "active_runs": 8,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9125,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1333,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26432::codeql (python)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26432",
+          "job": "codeql (python)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26432::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26432",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #23876::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #23876",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.4,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::AI Review::review",
+          "kind": "job",
+          "workflow": "AI Review",
+          "job": "review",
+          "pass_rate_30d": 0.8649,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26866::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26866",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.8,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (23655)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (23655)",
+          "pass_rate_30d": 0.973,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (26664)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (26664)",
+          "pass_rate_30d": 0.9565,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (23735)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (23735)",
+          "pass_rate_30d": 0.9773,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (25945)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (25945)",
+          "pass_rate_30d": 0.875,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@v0.35.0) / a2-1 card-(part 7-7)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@v0.35.0) / a2-1 card-(part 7-7)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@v0.35.0) / 310p-1 card-(part 1-2)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@v0.35.0) / 310p-1 card-(part 1-2)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@v0.35.0) / 310p-4 card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@v0.35.0) / 310p-4 card-(part 1-1)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / 310p-2 card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / 310p-2 card-(part 1-1)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a2-1 card-(part 4-7)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a2-1 card-(part 4-7)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a3-4 card-(part 2-5)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a3-4 card-(part 2-5)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a2-1 card-(part 5-7)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / a2-1 card-(part 5-7)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #26866::end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / 310p-4 card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #26866",
+          "job": "end-to-end-test (vllm@99330f377dc502ffdfeec5a9912aa884f61cf871) / 310p-4 card-(part 1-1)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 13,
+      "merge_gate_code_failures": 1,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 12,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 50259785083,
+          "sha": "2615ec16444e7e96faa8835cbcd292351b993f33",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50259785083/job/155026218406",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50221936573,
+          "sha": "4110869c1201cf84a15736ae1f4fbfd943bfe6c5",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50221936573/job/155028851958",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50263660390,
+          "sha": "bcde5e6ea7f6edc57984b15f4ae46da66ed89d19",
+          "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+          "evidence": "Resolve source snapshot",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50263660390/job/155031597183",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50263871263,
+          "sha": "fa044aeb044bf3cf568916214415f4343438cdd2",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50263871263/job/155031883714",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50265857411,
+          "sha": "7149650c00f3c198319d3148f4c1e1b8fb514b0b",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50265857411/job/155039527080",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50266006166,
+          "sha": "ea8cbdbc65ff6a02c9f8799d1d50221caf13d096",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50266006166/job/155041166424",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50266270421,
+          "sha": "cae7a43c401466df680dc0f5afe30f70fc247ba5",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50266270421/job/155041651814",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50266773440,
+          "sha": "d5c9f698078f9bd1ffe91b2b2efd6516dff2f7a1",
+          "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+          "evidence": "Resolve source snapshot",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50266773440/job/155041989030",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50267500961,
+          "sha": "8104125f3cf1c298b70da57ceaf6caf28b3ebd3f",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50267500961/job/155044083019",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50268122536,
+          "sha": "95fb76fff77f8e80c6fb9a3fe6019c5947e1176f",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50268122536/job/155047205873",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50268962665,
+          "sha": "fd158064cb99dda348737a01ad3d5d5702229019",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50268962665/job/155050287207",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50270331112,
+          "sha": "661f518010ac25837f49b38fac7a128de3666b1b",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50270331112/job/155053784338",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-18T10:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 239,
+      "jobs": 834,
+      "workflow_failures": 24,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 25,
+      "ignored_nonverdicts": 47,
+      "unresolved_failures": 15,
+      "probabilistic_jobs": 14,
+      "active_runs": 15,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9125,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1333,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::AI Review::review",
+          "kind": "job",
+          "workflow": "AI Review",
+          "job": "review",
+          "pass_rate_30d": 0.8649,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 9,
+      "merge_gate_code_failures": 1,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 8,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 50271467457,
+          "sha": "04b5226690a18c41c264e3b6a3b445f10bb15b0a",
+          "reason": "MERGE_PATH_FAILURE_UNKNOWN",
+          "evidence": "Validate test coverage config",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50271467457/job/155057620197",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50271435674,
+          "sha": "18449e87432d1d849a3f5ee1450f19f15397153d",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50271435674/job/155057887142",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50271715895,
+          "sha": "d8776ab244dfc22da1f277828ba20de5ffb7bc2b",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50271715895/job/155058403043",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50272877573,
+          "sha": "6d3f7ceb825a9116506fbb61144b8c37f660976e",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50272877573/job/155062502555",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50275585022,
+          "sha": "46b647373a70491dfcba18b5915e1373773c390f",
+          "reason": "MERGE_PATH_SETUP_FAILURE_UNKNOWN",
+          "evidence": "Install vllm-ascend dev (conditional)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50275585022/job/155069140509",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50272320094,
+          "sha": "911a0896e788401397521c05e3146c6c0491129f",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50272320094/job/155071220889",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50276449381,
+          "sha": "5ce0f9f6335749d4b585165a808f30d9de37e45f",
+          "reason": "PR_TITLE_POLICY_FAILURE",
+          "evidence": "PR title must contain one of the following prefixes: [BugFix], [Performance], [Test], [CI], [Feature], [Doc], [Misc], [Community], [Refactor], [Revert]",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50276449381/job/155072388572",
+          "kind": "code"
+        },
+        {
+          "run_id": 50276077292,
+          "sha": "2e4bfa2da1cbd548ef2b8b8d30623b55138f26f1",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50276077292/job/155072993336",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50279517491,
+          "sha": "1455145c385690b3cd97eb7647f69598cc8bcbcf",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50279517491/job/155085118185",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-18T11:00:00Z",
