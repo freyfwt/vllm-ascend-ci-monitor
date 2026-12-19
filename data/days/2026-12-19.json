@@ -2,28 +2,28 @@
   "schema_version": 2,
   "date": "2026-12-19",
   "timezone": "UTC",
-  "updated_at": "2026-12-19T12:04:36Z",
-  "status": "degraded",
+  "updated_at": "2026-12-19T17:04:04Z",
+  "status": "down",
   "metrics": {
-    "availability": 1.0,
-    "availability_floor": 0.583333,
-    "coverage": 0.583333,
-    "expected_hours": 12,
-    "observed_hours": 7,
-    "healthy_hours": 3,
-    "degraded_hours": 4,
-    "down_hours": 0,
-    "unknown_hours": 5,
-    "runs": 919,
-    "jobs": 3600,
-    "merge_gate_runs": 16,
+    "availability": 0.9,
+    "availability_floor": 0.529412,
+    "coverage": 0.588235,
+    "expected_hours": 17,
+    "observed_hours": 10,
+    "healthy_hours": 4,
+    "degraded_hours": 5,
+    "down_hours": 1,
+    "unknown_hours": 7,
+    "runs": 1231,
+    "jobs": 5043,
+    "merge_gate_runs": 20,
     "merge_gate_code_failures": 4,
-    "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 12,
+    "merge_blocking_ci_failures": 2,
+    "merge_gate_unknown_failures": 14,
     "infra_failures": 0,
-    "code_failures": 80,
-    "unresolved_failures": 39,
-    "probabilistic_jobs": 90
+    "code_failures": 119,
+    "unresolved_failures": 64,
+    "probabilistic_jobs": 129
   },
   "hours": [
     {
@@ -803,69 +803,331 @@
     },
     {
       "hour": "2026-12-19T13:00:00Z",
-      "status": "unknown",
+      "status": "healthy",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 174,
+      "jobs": 777,
+      "workflow_failures": 18,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
+      "code_failures": 24,
+      "ignored_nonverdicts": 37,
+      "unresolved_failures": 12,
+      "probabilistic_jobs": 15,
       "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
+      "probabilistic": [
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.7903,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "pass_rate_30d": 0.9756,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9762,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9773,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8269,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26874::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26874",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.7778,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9083,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1583,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::AI Review::review",
+          "kind": "job",
+          "workflow": "AI Review",
+          "job": "review",
+          "pass_rate_30d": 0.901,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (23735)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (23735)",
+          "pass_rate_30d": 0.98,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (25945)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (25945)",
+          "pass_rate_30d": 0.9167,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Recipes Preview Comment::comment (23655)",
+          "kind": "job",
+          "workflow": "Recipes Preview Comment",
+          "job": "comment (23655)",
+          "pass_rate_30d": 0.9756,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 0,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 0,
+      "nonblocking_ci_failures": 0,
       "merge_gate_evidence": []
     },
     {
       "hour": "2026-12-19T14:00:00Z",
-      "status": "unknown",
+      "status": "down",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 75,
+      "jobs": 385,
+      "workflow_failures": 9,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 7,
+      "ignored_nonverdicts": 6,
+      "unresolved_failures": 8,
+      "probabilistic_jobs": 19,
+      "active_runs": 3,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9083,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1583,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26647::Prepare CI context",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26647",
+          "job": "Prepare CI context",
+          "pass_rate_30d": 0.8889,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly-310P (scheduled)::Export global env vars as job outputs",
+          "kind": "job",
+          "workflow": "Nightly-310P (scheduled)",
+          "job": "Export global env vars as job outputs",
+          "pass_rate_30d": 0.9697,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26919::select-tests",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26919",
+          "job": "select-tests",
+          "pass_rate_30d": 0.7143,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9773,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::collect-build-info / collect",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "collect-build-info / collect",
+          "pass_rate_30d": 0.5882,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8269,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.5714,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@d85892a64f90a9df1c03af975ee7010fee535c6d) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.75,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26934::unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26934",
+          "job": "unit-test (vllm@v0.35.0) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.75,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 2,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 2,
+      "merge_gate_unknown_failures": 0,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 50495871090,
+          "sha": "8d2b9bfba4ec195fce146a0ea8ebe2f18fdf1d94",
+          "reason": "DOWNLOAD",
+          "evidence": "Failed to download action 'https://codeload.github.com/actions/checkout/tar.gz/3d3c42e5aac5ba805825da76410c181273ba90b1'. Error: The request was canceled due to the configured HttpClient.Timeout of 100 seconds elapsing.",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50495871090/job/155814439188",
+          "kind": "ci"
+        },
+        {
+          "run_id": 50500107563,
+          "sha": "0d937ab5449f8e63c7771f6f841cd20f02cd52d3",
+          "reason": "SAME_SHA_MIXED_OUTCOME",
+          "evidence": "select-tests failed and passed on the same commit",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50500107563/job/155824055299",
+          "kind": "ci"
+        }
+      ]
     },
     {
       "hour": "2026-12-19T15:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 63,
+      "jobs": 281,
+      "workflow_failures": 8,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 8,
+      "ignored_nonverdicts": 1,
+      "unresolved_failures": 5,
+      "probabilistic_jobs": 5,
+      "active_runs": 3,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.9083,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1583,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26919::select-tests",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26919",
+          "job": "select-tests",
+          "pass_rate_30d": 0.7143,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #26647::Prepare CI context",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #26647",
+          "job": "Prepare CI context",
+          "pass_rate_30d": 0.8889,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 2,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 2,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 50503885918,
+          "sha": "fc04e3f0cff7adf6e3aa55e808ef249f116a1df6",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50503885918/job/155839363635",
+          "kind": "unknown"
+        },
+        {
+          "run_id": 50504338763,
+          "sha": "fb50e6c28c51b82e04323e6974bd400bf9cb4b63",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50504338763/job/155840280987",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-19T16:00:00Z",
