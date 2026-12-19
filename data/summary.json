@@ -2,20 +2,20 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-12-19T06:17:42Z",
+  "updated_at": "2026-12-19T12:04:36Z",
   "latest_hour": {
-    "hour": "2026-12-19T05:00:00Z",
-    "status": "degraded",
+    "hour": "2026-12-19T10:00:00Z",
+    "status": "healthy",
     "coverage": "complete",
-    "runs": 84,
-    "jobs": 346,
-    "workflow_failures": 8,
+    "runs": 176,
+    "jobs": 565,
+    "workflow_failures": 4,
     "infra_failures": 0,
-    "code_failures": 6,
-    "ignored_nonverdicts": 9,
-    "unresolved_failures": 5,
-    "probabilistic_jobs": 10,
-    "active_runs": 6,
+    "code_failures": 4,
+    "ignored_nonverdicts": 4,
+    "unresolved_failures": 3,
+    "probabilistic_jobs": 12,
+    "active_runs": 1,
     "reasons": {},
     "failures": [],
     "probabilistic": [
@@ -28,80 +28,55 @@
         "reason": "same_commit_mixed_outcomes"
       },
       {
+        "key": "job::AI Review::review",
+        "kind": "job",
+        "workflow": "AI Review",
+        "job": "review",
+        "pass_rate_30d": 0.8969,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
         "key": "job::E2E::ci-gate",
         "kind": "job",
         "workflow": "E2E",
         "job": "ci-gate",
-        "pass_rate_30d": 0.1458,
+        "pass_rate_30d": 0.1542,
         "reason": "same_commit_mixed_outcomes"
       },
       {
-        "key": "job::PR CI · e2e · PR #27140::pre-commit",
+        "key": "job::PR CI · e2e · PR #26874::pre-commit",
         "kind": "job",
-        "workflow": "PR CI · e2e · PR #27140",
+        "workflow": "PR CI · e2e · PR #26874",
         "job": "pre-commit",
-        "pass_rate_30d": 0.5,
+        "pass_rate_30d": 0.75,
         "reason": "same_commit_mixed_outcomes"
       }
     ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 4,
-    "merge_gate_code_failures": 3,
+    "merge_gate_runs": 0,
+    "merge_gate_code_failures": 0,
     "merge_gate_policy_failures": 0,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 1,
+    "merge_gate_unknown_failures": 0,
     "nonblocking_ci_failures": 0,
-    "merge_gate_evidence": [
-      {
-        "run_id": 50445984884,
-        "sha": "57ae2ea4fc28da0247d9613855f05a798a05d7c8",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "pre-commit hook(s) made changes.",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50445984884/job/155654008715",
-        "kind": "code"
-      },
-      {
-        "run_id": 50448102987,
-        "sha": "59423cb7a25e102f1aa6a741ba339a2ea7f30902",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "pre-commit hook(s) made changes.",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50448102987/job/155660270205",
-        "kind": "code"
-      },
-      {
-        "run_id": 50451129731,
-        "sha": "9ba79b6e3e34ca1a8e1aa256a9bc30c559f26baa",
-        "reason": "MERGE_PATH_FAILURE_UNKNOWN",
-        "evidence": "Resolve source snapshot",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50451129731/job/155670563294",
-        "kind": "unknown"
-      },
-      {
-        "run_id": 50451216692,
-        "sha": "c4fe521aa8a42c1b82cb6ec51d8491b734ecd75a",
-        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
-        "evidence": "pre-commit hook(s) made changes.",
-        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50451216692/job/155670604705",
-        "kind": "code"
-      }
-    ]
+    "merge_gate_evidence": []
   },
   "days_tracked": 141,
   "overall": {
     "availability": 0.927471,
-    "availability_floor": 0.303922,
-    "coverage": 0.327689,
+    "availability_floor": 0.303381,
+    "coverage": 0.327106,
     "observed_hours": 1103,
-    "healthy_hours": 290,
-    "degraded_hours": 733,
+    "healthy_hours": 292,
+    "degraded_hours": 731,
     "down_hours": 80,
-    "unknown_hours": 2263,
-    "merge_gate_runs": 9602,
+    "unknown_hours": 2269,
+    "merge_gate_runs": 9534,
     "merge_blocking_ci_failures": 112,
-    "merge_gate_unknown_failures": 5759,
+    "merge_gate_unknown_failures": 5725,
     "infra_failures": 0,
-    "code_failures": 12417,
-    "unresolved_failures": 11886,
-    "probabilistic_jobs": 32315
+    "code_failures": 12393,
+    "unresolved_failures": 11831,
+    "probabilistic_jobs": 32235
   }
 }
