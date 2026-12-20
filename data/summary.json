@@ -2,48 +2,106 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-12-20T01:54:06Z",
+  "updated_at": "2026-12-20T08:03:57Z",
   "latest_hour": {
-    "hour": "2026-12-20T00:00:00Z",
-    "status": "healthy",
+    "hour": "2026-12-20T07:00:00Z",
+    "status": "degraded",
     "coverage": "complete",
-    "runs": 3,
-    "jobs": 8,
-    "workflow_failures": 0,
+    "runs": 73,
+    "jobs": 311,
+    "workflow_failures": 4,
     "infra_failures": 0,
-    "code_failures": 0,
-    "ignored_nonverdicts": 1,
-    "unresolved_failures": 0,
-    "probabilistic_jobs": 0,
-    "active_runs": 1,
+    "code_failures": 3,
+    "ignored_nonverdicts": 21,
+    "unresolved_failures": 2,
+    "probabilistic_jobs": 7,
+    "active_runs": 8,
     "reasons": {},
     "failures": [],
-    "probabilistic": [],
+    "probabilistic": [
+      {
+        "key": "job::E2E::select-tests",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "select-tests",
+        "pass_rate_30d": 0.9083,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::E2E::ci-gate",
+        "kind": "job",
+        "workflow": "E2E",
+        "job": "ci-gate",
+        "pass_rate_30d": 0.1542,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+        "pass_rate_30d": 0.9767,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+        "pass_rate_30d": 0.9778,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Nightly Image Build (with base)::collect-build-info / collect",
+        "kind": "job",
+        "workflow": "Nightly Image Build (with base)",
+        "job": "collect-build-info / collect",
+        "pass_rate_30d": 0.6389,
+        "reason": "same_commit_mixed_outcomes"
+      }
+    ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 0,
-    "merge_gate_code_failures": 0,
+    "merge_gate_runs": 2,
+    "merge_gate_code_failures": 1,
     "merge_gate_policy_failures": 0,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 0,
+    "merge_gate_unknown_failures": 1,
     "nonblocking_ci_failures": 0,
-    "merge_gate_evidence": []
+    "merge_gate_evidence": [
+      {
+        "run_id": 50594567466,
+        "sha": "0428d74bc12372da449153e027e579190dd88b24",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50594567466/job/156117434610",
+        "kind": "unknown"
+      },
+      {
+        "run_id": 50595005542,
+        "sha": "a85ad17c90d891d85f4c83f33f25637b49000d7b",
+        "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+        "evidence": "Run mypy",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50595005542/job/156117661416",
+        "kind": "code"
+      }
+    ]
   },
   "days_tracked": 142,
   "overall": {
-    "availability": 0.926697,
-    "availability_floor": 0.302511,
-    "coverage": 0.32644,
-    "observed_hours": 1105,
-    "healthy_hours": 297,
-    "degraded_hours": 727,
+    "availability": 0.92663,
+    "availability_floor": 0.301592,
+    "coverage": 0.325472,
+    "observed_hours": 1104,
+    "healthy_hours": 298,
+    "degraded_hours": 725,
     "down_hours": 81,
-    "unknown_hours": 2280,
-    "merge_gate_runs": 9470,
+    "unknown_hours": 2288,
+    "merge_gate_runs": 9369,
     "merge_blocking_ci_failures": 114,
-    "merge_gate_unknown_failures": 5705,
+    "merge_gate_unknown_failures": 5654,
     "infra_failures": 0,
-    "code_failures": 12406,
-    "unresolved_failures": 11783,
-    "probabilistic_jobs": 32066
+    "code_failures": 12286,
+    "unresolved_failures": 11669,
+    "probabilistic_jobs": 31774
   }
 }
