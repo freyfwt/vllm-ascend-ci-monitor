@@ -2,48 +2,98 @@
   "schema_version": 2,
   "tracking_start": "2026-08-01",
   "timezone": "UTC",
-  "updated_at": "2026-12-21T22:37:36Z",
+  "updated_at": "2026-12-22T04:00:29Z",
   "latest_hour": {
-    "hour": "2026-12-21T21:00:00Z",
-    "status": "healthy",
+    "hour": "2026-12-22T02:00:00Z",
+    "status": "degraded",
     "coverage": "complete",
-    "runs": 3,
-    "jobs": 71,
-    "workflow_failures": 0,
+    "runs": 318,
+    "jobs": 1193,
+    "workflow_failures": 16,
     "infra_failures": 0,
-    "code_failures": 0,
-    "ignored_nonverdicts": 0,
-    "unresolved_failures": 0,
-    "probabilistic_jobs": 0,
-    "active_runs": 3,
+    "code_failures": 18,
+    "ignored_nonverdicts": 105,
+    "unresolved_failures": 5,
+    "probabilistic_jobs": 184,
+    "active_runs": 12,
     "reasons": {},
     "failures": [],
-    "probabilistic": [],
+    "probabilistic": [
+      {
+        "key": "job::PR CI · e2e · PR #26057::select-tests",
+        "kind": "job",
+        "workflow": "PR CI · e2e · PR #26057",
+        "job": "select-tests",
+        "pass_rate_30d": 0.5,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Recipes Preview Comment::select-prs",
+        "kind": "job",
+        "workflow": "Recipes Preview Comment",
+        "job": "select-prs",
+        "pass_rate_30d": 0.65,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::Post Coverage Comment::post-coverage-comment",
+        "kind": "job",
+        "workflow": "Post Coverage Comment",
+        "job": "post-coverage-comment",
+        "pass_rate_30d": 0.775,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::AI Review::review",
+        "kind": "job",
+        "workflow": "AI Review",
+        "job": "review",
+        "pass_rate_30d": 0.918,
+        "reason": "same_commit_mixed_outcomes"
+      },
+      {
+        "key": "job::PR CI · e2e · PR #26934::pre-commit",
+        "kind": "job",
+        "workflow": "PR CI · e2e · PR #26934",
+        "job": "pre-commit",
+        "pass_rate_30d": 0.6,
+        "reason": "same_commit_mixed_outcomes"
+      }
+    ],
     "merge_gate_analyzed": true,
-    "merge_gate_runs": 0,
+    "merge_gate_runs": 1,
     "merge_gate_code_failures": 0,
     "merge_gate_policy_failures": 0,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 0,
+    "merge_gate_unknown_failures": 1,
     "nonblocking_ci_failures": 0,
-    "merge_gate_evidence": []
+    "merge_gate_evidence": [
+      {
+        "run_id": 50944387392,
+        "sha": "0d87d95e084f3876761dd2407005347488550cce",
+        "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+        "evidence": "CODEOWNERS approval check | Check all required jobs",
+        "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/50944387392/job/157310939557",
+        "kind": "unknown"
+      }
+    ]
   },
-  "days_tracked": 143,
+  "days_tracked": 144,
   "overall": {
-    "availability": 0.929155,
-    "availability_floor": 0.298251,
-    "coverage": 0.320991,
-    "observed_hours": 1101,
-    "healthy_hours": 301,
+    "availability": 0.92922,
+    "availability_floor": 0.298021,
+    "coverage": 0.320722,
+    "observed_hours": 1102,
+    "healthy_hours": 302,
     "degraded_hours": 722,
     "down_hours": 78,
-    "unknown_hours": 2329,
-    "merge_gate_runs": 8991,
+    "unknown_hours": 2334,
+    "merge_gate_runs": 8902,
     "merge_blocking_ci_failures": 110,
-    "merge_gate_unknown_failures": 5523,
+    "merge_gate_unknown_failures": 5499,
     "infra_failures": 0,
-    "code_failures": 12153,
-    "unresolved_failures": 11325,
-    "probabilistic_jobs": 30734
+    "code_failures": 12103,
+    "unresolved_failures": 11238,
+    "probabilistic_jobs": 30572
   }
 }
