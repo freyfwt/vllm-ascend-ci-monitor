@@ -2,28 +2,28 @@
   "schema_version": 2,
   "date": "2026-12-29",
   "timezone": "UTC",
-  "updated_at": "2026-12-29T02:25:38Z",
-  "status": "healthy",
+  "updated_at": "2026-12-29T11:00:01Z",
+  "status": "degraded",
   "metrics": {
     "availability": 1.0,
-    "availability_floor": 1.0,
-    "coverage": 1.0,
-    "expected_hours": 2,
-    "observed_hours": 2,
+    "availability_floor": 0.454545,
+    "coverage": 0.454545,
+    "expected_hours": 11,
+    "observed_hours": 5,
     "healthy_hours": 2,
-    "degraded_hours": 0,
+    "degraded_hours": 3,
     "down_hours": 0,
-    "unknown_hours": 0,
-    "runs": 196,
-    "jobs": 643,
-    "merge_gate_runs": 0,
-    "merge_gate_code_failures": 0,
+    "unknown_hours": 6,
+    "runs": 1213,
+    "jobs": 3598,
+    "merge_gate_runs": 4,
+    "merge_gate_code_failures": 1,
     "merge_blocking_ci_failures": 0,
-    "merge_gate_unknown_failures": 0,
+    "merge_gate_unknown_failures": 3,
     "infra_failures": 0,
-    "code_failures": 14,
-    "unresolved_failures": 7,
-    "probabilistic_jobs": 3
+    "code_failures": 109,
+    "unresolved_failures": 37,
+    "probabilistic_jobs": 53
   },
   "hours": [
     {
@@ -205,69 +205,484 @@
     },
     {
       "hour": "2026-12-29T07:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 395,
+      "jobs": 775,
+      "workflow_failures": 39,
       "infra_failures": 0,
-      "code_failures": 0,
+      "code_failures": 46,
       "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "unresolved_failures": 14,
+      "probabilistic_jobs": 7,
+      "active_runs": 5,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::PR CI · e2e · PR #29196::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #29196",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · basic · PR #28755::Prepare CI context",
+          "kind": "job",
+          "workflow": "PR CI · basic · PR #28755",
+          "job": "Prepare CI context",
+          "pass_rate_30d": 0.8333,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.8917,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9254,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9833,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 2,
+      "merge_gate_code_failures": 1,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 1,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 52468932795,
+          "sha": "c6acd42369e39b4f1d9f7471ef44b385a67e0dc5",
+          "reason": "DETERMINISTIC_CHECK_OR_TEST_FAILURE",
+          "evidence": "::group::mypy Python 3.11 (failed)",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52468932795/job/162316930166",
+          "kind": "code"
+        },
+        {
+          "run_id": 52466849426,
+          "sha": "c88d36567e0e7b0117a8b379c06b448550a97f96",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52466849426/job/162317483065",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-29T08:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 300,
+      "jobs": 725,
+      "workflow_failures": 16,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 17,
+      "ignored_nonverdicts": 66,
+      "unresolved_failures": 7,
+      "probabilistic_jobs": 19,
+      "active_runs": 11,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::AI Review::review",
+          "kind": "job",
+          "workflow": "AI Review",
+          "job": "review",
+          "pass_rate_30d": 0.8103,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9265,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8356,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-aarch64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-aarch64-cpu-4, arm64)",
+          "pass_rate_30d": 0.8364,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9365,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9531,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9254,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9118,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-310p (openeuler) / Build base image (310p-openeuler-openeuler) / build (linux-aarch64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-310p (openeuler) / Build base image (310p-openeuler-openeuler) / build (linux-aarch64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9388,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8592,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-aarch64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-aarch64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9833,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "pass_rate_30d": 0.9825,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9828,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::collect-build-info / collect",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "collect-build-info / collect",
+          "pass_rate_30d": 0.7143,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · e2e · PR #27040::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #27040",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #29132::unit-test (vllm@a330e213f5c153cb09d2ce94f5e4b6bfccee1762) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #29132",
+          "job": "unit-test (vllm@a330e213f5c153cb09d2ce94f5e4b6bfccee1762) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · basic · PR #28755::Prepare CI context",
+          "kind": "job",
+          "workflow": "PR CI · basic · PR #28755",
+          "job": "Prepare CI context",
+          "pass_rate_30d": 0.8333,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 1,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 1,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 52480702424,
+          "sha": "0a73f64bedc0510bc085f2d261a440dd476d7298",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52480702424/job/162357737632",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-29T09:00:00Z",
-      "status": "unknown",
+      "status": "degraded",
       "coverage": "complete",
-      "runs": 0,
-      "jobs": 0,
-      "workflow_failures": 0,
+      "runs": 322,
+      "jobs": 1455,
+      "workflow_failures": 21,
       "infra_failures": 0,
-      "code_failures": 0,
-      "ignored_nonverdicts": 0,
-      "unresolved_failures": 0,
-      "probabilistic_jobs": 0,
-      "active_runs": 0,
-      "merge_gate_runs": 0,
-      "merge_gate_code_failures": 0,
-      "merge_blocking_ci_failures": 0,
-      "merge_gate_unknown_failures": 0,
+      "code_failures": 32,
+      "ignored_nonverdicts": 160,
+      "unresolved_failures": 9,
+      "probabilistic_jobs": 24,
+      "active_runs": 17,
       "reasons": {},
       "failures": [],
-      "probabilistic": [],
-      "merge_gate_evidence": []
+      "probabilistic": [
+        {
+          "key": "job::PR CI · e2e · PR #29005::pre-commit",
+          "kind": "job",
+          "workflow": "PR CI · e2e · PR #29005",
+          "job": "pre-commit",
+          "pass_rate_30d": 0.5,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::select-tests",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "select-tests",
+          "pass_rate_30d": 0.8917,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::E2E::ci-gate",
+          "kind": "job",
+          "workflow": "E2E",
+          "job": "ci-gate",
+          "pass_rate_30d": 0.1667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9265,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8592,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (ubuntu) / Build base image (a3-ubuntu) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.8571,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-310p (openeuler) / Build base image (310p-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-310p (openeuler) / Build base image (310p-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.8462,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.8356,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9118,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9531,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (openeuler) / Build base image (a5-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9412,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (openeuler) / Build base image (openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9231,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9231,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9254,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-amd64-cpu-4, amd64)",
+          "pass_rate_30d": 0.9365,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-arm64-cpu-4, arm64)",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-310p (ubuntu) / Build base image (310p-ubuntu) / build (linux-arm64-cpu-4, arm64)",
+          "pass_rate_30d": 0.9286,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a2 (ubuntu) / Build base image (a2-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9833,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a3 (openeuler) / Build base image (a3-openeuler-openeuler) / merge-image",
+          "pass_rate_30d": 0.9825,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "Build nightly-a5 (ubuntu) / Build base image (a5-ubuntu) / merge-image",
+          "pass_rate_30d": 0.9828,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::Nightly Image Build (with base)::collect-build-info / collect",
+          "kind": "job",
+          "workflow": "Nightly Image Build (with base)",
+          "job": "collect-build-info / collect",
+          "pass_rate_30d": 0.7143,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::PR CI · main2main · PR #29132::unit-test (vllm@a330e213f5c153cb09d2ce94f5e4b6bfccee1762) / cpu-ut card-(part 1-1)",
+          "kind": "job",
+          "workflow": "PR CI · main2main · PR #29132",
+          "job": "unit-test (vllm@a330e213f5c153cb09d2ce94f5e4b6bfccee1762) / cpu-ut card-(part 1-1)",
+          "pass_rate_30d": 0.6667,
+          "reason": "same_commit_mixed_outcomes"
+        },
+        {
+          "key": "job::AI Review::review",
+          "kind": "job",
+          "workflow": "AI Review",
+          "job": "review",
+          "pass_rate_30d": 0.8103,
+          "reason": "same_commit_mixed_outcomes"
+        }
+      ],
+      "merge_gate_analyzed": true,
+      "merge_gate_runs": 1,
+      "merge_gate_code_failures": 0,
+      "merge_gate_policy_failures": 0,
+      "merge_blocking_ci_failures": 0,
+      "merge_gate_unknown_failures": 1,
+      "nonblocking_ci_failures": 0,
+      "merge_gate_evidence": [
+        {
+          "run_id": 52490414203,
+          "sha": "29794c9b17f48790b142d01728a36a1bc9f56e95",
+          "reason": "CI_GATE_FAILURE_UNEXPLAINED",
+          "evidence": "CODEOWNERS approval check | Check all required jobs",
+          "url": "https://github.com/vllm-project/vllm-ascend/actions/runs/52490414203/job/162389837976",
+          "kind": "unknown"
+        }
+      ]
     },
     {
       "hour": "2026-12-29T10:00:00Z",
